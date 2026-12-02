@@ -4,3 +4,5 @@ vim.lsp.config("roc", {
   root_markers = { "main.roc", ".git" },
 })
 vim.lsp.enable("roc")
+
+return {}
